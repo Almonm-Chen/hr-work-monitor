@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {monitoringConclusion, interviewConclusion} from '../server/interview-conclusion.mjs';
+import {buildRecruitmentBoard} from '../src/recruitment-board.mjs';
+const now=new Date('2026-12-02T04:00:00Z');
+const ended={id:'i1',stage:'初面',begin_time:'2026-12-01T01:00:00Z',end_time:'2026-12-01T02:00:00Z',_monitorConclusion:'reject',interview_record_list:[{id:'r1',commit_status:1}]};
+test('only a verified current-stage latest rejection stops monitoring',()=>{assert.equal(monitoringConclusion([ended],'初面',now).value,'reject');assert.equal(monitoringConclusion([ended],'二面',now).value,'unknown');assert.equal(monitoringConclusion([ended,{id:'i2',stage:'二面',begin_time:'2026-12-03T01:00:00Z'}],'初面',now).value,'unknown');assert.equal(monitoringConclusion([{...ended,_monitorConclusion:'unknown'}],'初面',now).value,'unknown');});
+test('rejected candidate leaves board but remains identifiable for review',()=>{const c={applicationId:'1',jobId:'j1',businessCode:'AR1',active:true,stage:'初面',sourceStatus:'ok',liveVerifiedAt:now.toISOString()};const b=buildRecruitmentBoard([{...c,monitorConclusion:{value:'reject'}},{...c,applicationId:'2',monitorConclusion:{value:'unknown'}}]);assert.equal(b.rejected.length,1);assert.equal(b.jobs[0].stages[1].length,1);});
+test('unsubmitted or conflicting interviewer conclusions never become reject',async()=>{const data=name=>({id:'r1',commit_status:1,module_assessments:[{module_name:'面试结论',dimension_assessments:[{dimension_name:'结论',dimension_option:{name}}]}]});assert.equal(await interviewConclusion({...ended,interview_record_list:[{id:'r1',commit_status:0}]},async()=>data('不通过')),'unknown');});

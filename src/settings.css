@@ -1,0 +1,9 @@
+.settingsGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.settingsGrid label{display:block}
+.settingsGrid input{margin-top:5px}
+.candidate{padding:12px 0;border-bottom:1px solid #e5e9ed}
+.candidate summary{cursor:pointer;line-height:1.5}
+.candidate small{color:#637080}
+@media(max-width:900px){.settingsGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.settingsGrid{grid-template-columns:1fr}}
+.healthStrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}.healthCard{text-align:left;border:1px solid #dce5e4;background:white;border-radius:10px;padding:13px 15px;color:#263943;display:grid;gap:3px}.healthCard:hover{border-color:#6cae9e}.healthCard span{font-size:12px;color:#596d78}.healthCard strong{font-size:15px}.healthCard small{color:#596d78;line-height:1.45}.healthCard.attention{border-left:4px solid #bb6c32}.healthCard.good{border-left:4px solid #24856e}.healthCard.unknown{border-left:4px solid #788b94}.quickAdd{display:flex;gap:10px}.quickAdd input{flex:1;min-width:0;padding:10px;border:1px solid #dbe2e6;border-radius:7px}.expandedForm{margin-top:14px}.task{width:100%;background:transparent;text-align:left;color:inherit}.task:focus-visible,.healthCard:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #287eae;outline-offset:2px}.taskGroup h3{font-size:14px;margin:18px 0 4px;color:#344e59}.taskGroup h3 span{font-weight:400;color:#637780;font-size:12px}.sourceDetails{margin:15px 0}.sourceDetails summary{cursor:pointer;color:#246a5d;margin-bottom:12px}.newTask{padding:16px 22px}.newTask .sectionHead{margin-bottom:10px}@media(max-width:900px){.healthStrip{grid-template-columns:1fr}}@media(max-width:650px){.quickAdd{flex-wrap:wrap}.quickAdd input{flex-basis:100%}.task{gap:8px}.state{text-align:right}.sectionHead{gap:10px}}

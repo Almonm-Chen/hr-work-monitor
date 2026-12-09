@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "appToken": "已脱敏_579d78a421d7",
+  "tableId": "ref_c2ec9fcc4513",
+  "tableUrl": "已脱敏_320f01d3dc03",
+  "calendar": {
+    "timezone": "已脱敏_efbb35d29ceb",
+    "alternatingSaturday": {
+      "anchorDate": "2000-01-01",
+      "anchorWorking": false
+    },
+    "officialDaysOff": [
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01"
+    ],
+    "officialWorkdays": [
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01",
+      "2000-01-01"
+    ]
+  },
+  "jobs": [
+    {
+      "businessCode": "已脱敏_bf634dd0a520",
+      "feishuJobCode": "已脱敏_8410904a48ba",
+      "jobName": "示例岗位d845227",
+      "jobId": "ref_e2087a840177"
+    },
+    {
+      "businessCode": "已脱敏_5e4519ee5d6e",
+      "feishuJobCode": "已脱敏_069facc10c11",
+      "jobName": "示例岗位67a4538",
+      "jobId": "ref_2e457c8ebff9"
+    },
+    {
+      "businessCode": "已脱敏_dd829d9ad6d3",
+      "feishuJobCode": "已脱敏_892253cdd98a",
+      "jobName": "示例岗位8975d82",
+      "jobId": "ref_9d5cc07bbee9"
+    },
+    {
+      "businessCode": "已脱敏_22d1e9e051ba",
+      "feishuJobCode": "已脱敏_8e44964716c6",
+      "jobName": "示例岗位fe440a4",
+      "jobId": "ref_a11ffa398859"
+    },
+    {
+      "businessCode": "已脱敏_c12922375feb",
+      "feishuJobCode": "已脱敏_7b5914306125",
+      "jobName": "示例岗位bcf865c",
+      "jobId": "ref_53fd1ff91079"
+    }
+  ],
+  "prewarmWorkspaceRoots": [
+    "已脱敏_5efe3c43769f"
+  ],
+  "pipelineHealth": {
+    "enabled": true,
+    "defaults": {
+      "hc": 1,
+      "offerAcceptanceRate": 0.8,
+      "closeWeeks": 6,
+      "applicationMinIncrement": 4,
+      "incrementWindowBusinessDays": 7,
+      "stages": {
+        "key_7aac31a4ad56": {
+          "minIncrement": 2,
+          "minStock": 2,
+          "maxStock": 4,
+          "activationWeek": 1,
+          "incrementWindowBusinessDays": 7
+        },
+        "key_b4190f4e503d": {
+          "minIncrement": 1,
+          "minStock": 1,
+          "maxStock": 2,
+          "activationWeek": 2,
+          "incrementWindowBusinessDays": 7
+        },
+        "key_a69cb5d80e42": {
+          "minIncrement": 1,
+          "minStock": 1,
+          "maxStock": 2,
+          "activationWeek": 3,
+          "incrementWindowBusinessDays": 14
+        },
+        "Offer": {
+          "minIncrement": 1,
+          "minStock": 1,
+          "maxStock": 2,
+          "activationWeek": 4,
+          "incrementWindowBusinessDays": 21
+        }
+      }
+    },
+    "jobs": {
+      "key_bf634dd0a520": {
+        "pipelineStartedAt": "2000-01-01",
+        "strategy": "已脱敏_5293e914b439"
+      },
+      "key_5e4519ee5d6e": {
+        "pipelineStartedAt": "2000-01-01"
+      },
+      "key_dd829d9ad6d3": {
+        "pipelineStartedAt": null
+      },
+      "key_22d1e9e051ba": {
+        "pipelineStartedAt": "2000-01-01",
+        "strategy": "已脱敏_81825cad5c7a",
+        "linkedGroup": "已脱敏_d9a789ebabb2"
+      },
+      "key_c12922375feb": {
+        "pipelineStartedAt": "2000-01-01",
+        "strategy": "已脱敏_81825cad5c7a",
+        "linkedGroup": "已脱敏_d9a789ebabb2"
+      }
+    },
+    "linkedGroups": [
+      {
+        "id": "ref_d9a789ebabb2",
+        "jobCodes": [
+          "已脱敏_22d1e9e051ba",
+          "已脱敏_c12922375feb"
+        ],
+        "primaryJobCode": "已脱敏_22d1e9e051ba",
+        "presentation": "已脱敏_81825cad5c7a",
+        "closeOnAnyHire": true
+      }
+    ]
+  },
+  "prewarmCandidateContexts": true,
+  "aiReview": {
+    "enabled": true,
+    "model": "已脱敏_b0c18f56ec6d",
+    "codexPath": "已脱敏_0c65bc197fdc",
+    "timeoutMs": 25032184041091
+  }
+}

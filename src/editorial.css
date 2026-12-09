@@ -1,0 +1,236 @@
+
+/* Recruiting Desk: editorial masthead, colorful entry points, quiet reading surfaces. */
+:root{--ink:#19181c;--muted:#585660;--line:#d9d5d8;--rule:#a39aa2;--surface:#fff;--canvas:#f8f6f5;--accent:#342459;--accent-dark:#211537;--nav:#f8f6f5}
+body{font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;background:var(--canvas);color:var(--ink)}
+.editorial{display:block}
+.editorial main{width:min(1512px,100%);padding:0 clamp(18px,3vw,50px) 54px}
+.topbar{width:min(1512px,100%);margin:auto;display:flex;align-items:center;gap:22px;padding:0 clamp(18px,3vw,50px);min-height:61px;color:var(--ink)}
+.topbar .brand{background:none;padding:0;flex:none;gap:9px;color:inherit}.topbar .brand strong{font-size:15px;color:var(--ink);font-weight:750;white-space:nowrap}
+.topbar .brandMark{width:27px;height:27px;display:flex;justify-content:center;align-items:center;gap:2.5px;background:#1d1b21;border-radius:4px}
+.brandMark i{width:2.5px;height:11px;transform:skewX(-16deg);background:#faf7fa}.brandMark i:nth-child(2){height:16px}.brandMark i:last-child{height:8px}
+.topbar nav{display:flex;gap:4px;margin-left:auto;min-width:0;overflow-x:auto;scrollbar-width:thin;align-self:center;align-items:center;padding:4px}
+.topbar nav button{width:auto;flex:none;display:flex;align-items:center;gap:5px;min-height:36px;padding:6px 11px;border:0;border-radius:var(--r-control);color:#55515a;white-space:nowrap;background:none}
+.topbar nav button svg{display:none}.topbar nav button[aria-current="page"]{background:#eee3f5;color:#49265d;font-weight:700}
+.topbar nav button em{background:none;color:#6b5578;min-width:auto;font-size:10px;padding-left:2px}
+.topbar .asideFoot{display:flex;align-items:center;gap:5px;flex:none;background:transparent;margin:0;padding:6px 0 6px 12px;border:0;border-left:1px solid var(--line);color:#55515a;font-size:11px;white-space:nowrap}
+.topbar .dot{margin:0;width:6px;height:6px}.topbar .green{background:#345ca1}.topbar .amber{background:#9d652e}
+.deskHeader{display:block;margin-bottom:16px;border:1px solid var(--rule);padding:0}
+.mastActions{display:flex;gap:8px}
+.editorial .outline,.editorial .primary{min-height:34px;border-radius:5px;padding:6px 12px;font-size:13px}
+.editorial .outline{background:transparent;color:#342f39;border-color:#c5bbc7}.editorial .outline:hover:not(:disabled){background:#eee8f0;border-color:#9d86a5}
+.editorial .primary{background:#211f25;color:white}.editorial .primary:hover:not(:disabled){background:#432854}
+.mastTitle{position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;min-height:156px;padding:21px 16px;background:var(--mast);--mast:#f9f4f1;--pattern:#6b384b;--reveal:#25192c;--radius:90px;text-align:center}
+.deskIndex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);margin:0 0 22px;overflow:hidden}
+.indexTile{min-height:104px;position:relative;isolation:isolate;overflow:hidden;padding:13px 16px;color:#201b24;text-align:left;background:var(--tile);--tile:#eadbfb;--tint:#55357c;transition:background-color .2s ease,color .2s ease}
+.indexTile.tile1{--tile:#f7e3dc;--tint:#983724}.indexTile.tile2{--tile:#e0eaf9;--tint:#304f87}.indexTile.tile3{--tile:#f3e9c9;--tint:#6f511d}
+.indexTile+ .indexTile{border-left:1px solid var(--rule)}
+.indexTile b{position:absolute;z-index:-1;right:-3px;bottom:-28px;font-size:93px;font-weight:850;letter-spacing:-.13em;line-height:1;color:var(--tint);opacity:.105;transition:transform .2s ease}
+.indexTile:hover:not(:disabled),.indexTile:focus-visible{background:var(--tint);color:white}.indexTile:hover b,.indexTile:focus-visible b{color:white;transform:translate(-8px,-8px);opacity:.2}
+.indexTile:focus-visible{outline:2px solid #fff;outline-offset:-4px}.indexTile span{font-size:13px}.indexTile strong{display:block;margin-top:4px;font-size:36px;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.06em}.indexTile i{position:absolute;top:12px;right:14px;font-style:normal;font-size:16px}
+.editorial .homeLayout{grid-template-columns:minmax(0,1fr) minmax(235px,300px);gap:21px}
+.editorial .workQueue,.editorial .railPanel,.editorial .taskSection,.editorial .panel{background:var(--surface);border-color:var(--line);box-shadow:none;border-radius:2px}
+.editorial .queueHeader{background:none;padding:17px 19px 8px}.editorial .queueHeader h2,.editorial .sectionHead h2{font-size:21px}.editorial .queueHeader p:not(.queueKicker){color:var(--muted);font-size:12px}
+.editorial .queueFilters{border-color:var(--line);padding:3px 13px 0;gap:4px}.editorial .queueFilters button{min-height:36px;border-radius:0;border-bottom:2px solid transparent;color:#595563}
+.editorial .queueFilters button.selected{background:#f4edf7;border-bottom-color:#7d439b;color:#53296a}
+.editorial .queueSections{padding:0 13px 13px}.editorial .queueGroup{margin-top:11px}.editorial .queueGroupHead{padding:6px 7px;background:#f4f1f3}.editorial .queueGroupHead h3{color:#3e3543;font-size:12px}.editorial .queueGroupHead span{color:#5b5360}
+.editorial .task{width:100%;text-align:left;background:none;border-color:#e9e5e8;min-height:56px;padding:10px 9px}.editorial .task:hover{background:#f5f0f8}.editorial .taskBody{min-width:0}.editorial .taskBody strong,.editorial .taskBody small{overflow-wrap:anywhere}
+.editorial .taskBody strong{color:var(--ink)}.editorial .taskBody small,.editorial .state{color:#5f5865}.editorial .state.late{color:#994036}
+.editorial .kind{font-size:11px;min-width:40px;padding:3px 5px;background:#f0e8f7;color:#57346e}.editorial .kind.message{background:#e7edf9;color:#354f81}.editorial .kind.wechat{background:#f4e9df;color:#744e2d}.editorial .kind.manual{background:#eeebef;color:#504656}
+.rowArrow{color:#775985;font-size:18px}
+.editorial .railPanel{padding:15px;background:#f1eff5;border-color:#d9d2e0}.editorial .railHealthItem{border-color:#e0d8e5;color:#352941}.editorial .railHealthItem small{color:#5b5363}.editorial .railHealthItem:hover{background:#e9e2f0}
+.editorial .railHead button{color:#633e7c}.editorial .queueKicker{color:#6e597c;margin-bottom:3px}
+.editorial .railHealthItem.good .healthDot,.editorial .healthCard.good{border-color:#586cb0}.editorial .railHealthItem.good .healthDot{background:#586cb0}.editorial .railHealthItem.good strong,.editorial .ok{color:#374c87}
+.deskLink{display:flex;justify-content:space-between;gap:10px;align-items:center;color:#5e347b;padding:10px 4px;text-align:left;background:none;border-bottom:1px solid var(--line);font-weight:650}
+.editorial .notice,.editorial .error{box-shadow:none;border-radius:3px}.editorial .saveNotice{background:#edf1fa;border-color:#d6deef;color:#314777}
+.editorial .healthCard,.editorial .source{box-shadow:none;background:#faf8fb;border-radius:3px}.editorial .healthCard span,.editorial .healthCard small,.editorial .sectionHead span,.editorial .source small,.editorial .row{color:#5b5365}
+.editorial .panel .row button{border:1px solid var(--line);color:var(--accent);background:#f2edf5;border-radius:4px;padding:4px 7px}
+.workspaceSheet{position:fixed;inset:0 0 0 auto;margin:0;width:min(100%,480px);max-width:none;height:100%;max-height:none;padding:0;border:0;border-left:1px solid var(--rule);background:var(--surface);color:var(--ink);box-shadow:-12px 0 40px #261b322c}
+.workspaceSheet::backdrop{background:#211a2b5e}.sheetContent{min-height:100%;padding:26px}
+.sheetHeading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--line)}.sheetHeading .eyebrow{color:#795590}
+.sheetHeading h2{font-size:25px;margin:5px 0 0;overflow-wrap:anywhere}.iconClose{width:34px;height:34px;flex:none;border-radius:4px;background:#eee9f0;color:#452d59;font-size:21px}
+.composeForm,.composeForm label{display:grid;gap:6px}.composeForm{gap:13px}.composeForm input,.composeForm textarea,.composeForm select{width:100%;min-width:0;background:#fff;padding:8px;border:1px solid #d4cad8;border-radius:5px;color:inherit}
+.composeForm textarea{resize:vertical}.composeDates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.composeForm label{font-size:13px;color:#4e3e57}.composeForm .sub{color:var(--muted)}
+.sheetMeta{display:grid;grid-template-columns:57px minmax(0,1fr);gap:10px;margin:19px 0;padding:15px 0;border-block:1px solid var(--line)}
+.sheetMeta dt{color:var(--muted)}.sheetMeta dd{margin:0;overflow-wrap:anywhere}.sheetMeta a{display:block;color:var(--accent)}.sheetMeta blockquote{margin:8px 0;padding:8px 10px;background:#f4f0f6}
+.workspaceSheet .drawerActions button{color:#58386b;background:#f5eff7;border-color:#e3d5e9}.workspaceSheet .drawerActions button:hover:not(:disabled){background:#ebe0f2}
+.taskDescription{white-space:pre-wrap;overflow-wrap:anywhere}.timeEditor{margin-top:15px}
+@media(max-width:890px){.topbar{gap:10px}.topbar nav button{padding-inline:7px}.topbar .asideFoot{display:none}.editorial .homeLayout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:650px){.topbar{display:block;padding-top:9px}.topbar .brand{margin-bottom:5px}.topbar nav{width:100%}.topbar nav button{min-height:35px}.editorial main{padding-inline:13px}.topbar{padding-inline:13px}.mastTitle{min-height:118px}.mastActions{gap:4px}.editorial .mastActions button{padding-inline:6px}.deskIndex{grid-template-columns:repeat(2,minmax(0,1fr))}.indexTile{min-height:74px}.indexTile strong{font-size:29px}.indexTile b{font-size:72px;bottom:-22px}.indexTile:nth-child(3){border-left:0}.indexTile:nth-child(n+3){border-top:1px solid var(--rule)}.sheetContent{padding:18px}}
+@media(max-width:360px){.composeDates{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.indexTile,.indexTile b{transition:none}}
+
+/* The Today wordmark now tiles across the canvas, behind the opaque content surfaces. */
+.editorial{
+  min-height:100vh;
+  background-color:var(--canvas);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='288' height='112' viewBox='0 0 288 112'%3E%3Cg fill='%235a3c55' fill-opacity='.039' font-family='Segoe UI,Arial,sans-serif' font-weight='900' font-size='34' letter-spacing='3' text-anchor='middle'%3E%3Ctext x='72' y='39'%3EDESK%3C/text%3E%3Ctext x='216' y='39'%3EDESK%3C/text%3E%3Ctext x='0' y='95'%3EDESK%3C/text%3E%3Ctext x='144' y='95'%3EDESK%3C/text%3E%3Ctext x='288' y='95'%3EDESK%3C/text%3E%3C/g%3E%3C/svg%3E");
+  background-repeat:repeat;
+  background-position:center top;
+}
+
+/* Keep the cursor effect entirely under the application surfaces. */
+.editorial{position:relative;isolation:isolate;--spot-ink:#21172b;--spot-size:clamp(72px,8vw,112px);--hover-ink:#3a1d51;--press-ink:#21102e;--spot-repeat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='288' height='112' viewBox='0 0 288 112'%3E%3Cg fill='white' fill-opacity='.10' font-family='Segoe UI,Arial,sans-serif' font-weight='900' font-size='34' letter-spacing='3' text-anchor='middle'%3E%3Ctext x='72' y='39'%3EDESK%3C/text%3E%3Ctext x='216' y='39'%3EDESK%3C/text%3E%3Ctext x='0' y='95'%3EDESK%3C/text%3E%3Ctext x='144' y='95'%3EDESK%3C/text%3E%3Ctext x='288' y='95'%3EDESK%3C/text%3E%3C/g%3E%3C/svg%3E")}
+.pageSpotlight{position:fixed;inset:0;z-index:0;pointer-events:none;visibility:hidden;background:var(--spot-ink) var(--spot-repeat) center top repeat fixed;clip-path:var(--spot-shape,circle(var(--spot-size) at var(--spot-x,50%) var(--spot-y,50%)))}
+.editorial>.topbar,.editorial>main{position:relative;z-index:1}
+.editorial>.topbar{background:var(--canvas)}
+.editorial .deskHeader{border:0}
+.editorial .mastTitle{background:transparent;color:var(--ink)}
+.mastCopy{position:relative;z-index:1;padding:0 10px}
+.mastCopy h1,.mastReveal strong{display:block;margin:0;font-size:clamp(36px,5.2vw,73px);font-weight:850;line-height:1.05;letter-spacing:-.065em}
+.mastCopy .sub,.mastReveal p{font-size:13px;margin:9px 0 0;color:#5f535e}
+.mastReveal{position:absolute;z-index:2;inset:0;display:grid;place-items:center;background:var(--spot-ink) var(--spot-repeat) center top repeat fixed;color:#fff;pointer-events:none;visibility:hidden;clip-path:var(--title-shape,circle(var(--spot-size) at var(--title-x,50%) var(--title-y,50%)))}
+.mastReveal p{color:#f2e7f7}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+  .editorial[data-spot=on]:not(:has(dialog[open],.boardOverlay)) :is(.pageSpotlight,.mastReveal){visibility:visible}
+}
+/* Non-interactive surfaces stay opaque; interactive surfaces invert on contact. */
+.editorial .topbar nav button,
+.editorial .topbar .brand,.editorial .asideFoot,
+.editorial .mastActions button,.editorial .queueFilters button,
+.editorial .task,.editorial .deskLink,
+.editorial .railHealthItem,.editorial .railHead button,
+.editorial .healthCard,.editorial .panel button,
+.editorial .boardDrawer button,.editorial .workspaceSheet button {
+  transition:background-color .12s ease,color .12s ease,border-color .12s ease;
+}
+.editorial .topbar nav button:is(:hover,:focus-visible),
+.editorial .topbar .brand:is(:hover,:focus-visible),
+.editorial .topbar .asideFoot:is(:hover,:focus-visible),
+.editorial .mastActions button:not(:disabled):is(:hover,:focus-visible),
+.editorial .queueFilters button:is(:hover,:focus-visible),
+.editorial .deskLink:is(:hover,:focus-visible),
+.editorial .railHealthItem:is(:hover,:focus-visible),
+.editorial .railHead button:is(:hover,:focus-visible),
+.editorial .healthCard:is(:hover,:focus-visible),
+.editorial .panel button:not(:disabled):is(:hover,:focus-visible),
+.editorial .panel summary:is(:hover,:focus-visible),
+.editorial .boardUncertain summary:is(:hover,:focus-visible),
+.editorial .boardDrawer button:not(:disabled):is(:hover,:focus-visible),
+.editorial .workspaceSheet button:not(:disabled):is(:hover,:focus-visible),
+.editorial .error button:is(:hover,:focus-visible){
+  color:#fff;background:var(--hover-ink);border-color:var(--hover-ink);
+}
+.editorial .topbar nav button:is(:hover,:focus-visible) em,
+.editorial .topbar .brand:is(:hover,:focus-visible) strong,
+.editorial .railHealthItem:is(:hover,:focus-visible) :is(strong,small),
+.editorial .healthCard:is(:hover,:focus-visible) :is(strong,span,small){color:#fff}
+.editorial .railHealthItem:is(:hover,:focus-visible) .healthDot{box-shadow:0 0 0 1px #ffffffbd}
+.editorial .boardCheck:is(:hover,:focus-within){color:#fff;background:var(--hover-ink);border-radius:4px;outline:3px solid var(--hover-ink)}
+.editorial .boardCheck:hover input{accent-color:#8d5fab}
+.editorial :is(input:not([type=checkbox]),select,textarea):not(:disabled):is(:hover,:focus-visible){border-color:#69448c}
+.editorial :is(.boardDrawer,.workspaceSheet) a:is(:hover,:focus-visible){color:#fff;background:var(--hover-ink)}
+.editorial :is(button,summary,a,input,select,textarea):focus-visible{outline:2px solid #8651b3;outline-offset:2px}
+.editorial .indexTile:focus-visible{outline:2px solid white;outline-offset:-4px}
+.editorial button:not(:disabled):active{background:var(--press-ink);color:white}
+@media(prefers-reduced-motion:reduce){.editorial :is(button,summary,a,input,select,textarea){transition:none}}
+
+/* Compact Today only; keep the destination pages at their original density. */
+.editorial .deskHeader:has(.mast-today){margin-bottom:10px}
+.editorial .mast-today{min-height:90px;padding-block:8px 10px}
+.mast-today .mastCopy h1,.mast-today .mastReveal strong{font-size:clamp(35px,4.1vw,58px)}
+.mast-today .mastCopy .sub,.mast-today .mastReveal p{margin-top:5px}
+.editorial:has(.mast-today)>main>.error{margin-bottom:11px;padding-block:8px}
+.editorial .deskIndex{margin-bottom:16px}
+.editorial .indexTile{min-height:78px;padding-block:9px}
+.editorial .indexTile strong{font-size:32px}
+.editorial .indexTile b{font-size:76px;bottom:-22px}
+.editorial .queueHeader{padding-block:12px 6px}
+.editorial .queueGroup{margin-top:8px}
+
+/* Rows confirm target without inverting the content while scanning a queue. */
+.editorial .task{box-shadow:inset 3px 0 transparent;transition:background-color .12s ease,box-shadow .12s ease}
+.editorial .task:is(:hover,:focus-visible){background:#f4edf8;box-shadow:inset 3px 0 #78419a}
+.editorial .task:is(:hover,:focus-visible) .rowArrow{color:#5b287a}
+.editorial .task:not(:disabled):active{color:var(--ink);background:#eadcf2;box-shadow:inset 3px 0 #5b287a}
+@media(max-width:650px){
+  .editorial .mast-today{min-height:82px}
+  .editorial .indexTile{min-height:67px}
+  .editorial .indexTile strong{font-size:27px}
+}
+@media(prefers-reduced-motion:reduce){.editorial .task{transition:none}}
+
+/* Shared card spacing for the Today groups and the dedicated task lists. */
+.editorial :is(.workQueue .queueGroup,.taskSection .taskList) .task + .task{margin-block-start:5px}
+/* Keep the rows solid; let the existing gaps show the patterned canvas. */
+.editorial .workQueue{background:transparent;border-color:transparent}
+.editorial .workQueue :is(.queueHeader,.queueFilters,.queueEmpty){background:var(--surface);border-inline:1px solid var(--line)}
+.editorial .workQueue .queueHeader{border-top:1px solid var(--line);border-radius:5px 5px 0 0}
+.editorial .workQueue :is(.queueFilters,.queueEmpty){border-bottom:1px solid var(--line);border-radius:0 0 5px 5px}
+.editorial .workQueue .queueGroupHead{background:#f1eef2}
+.editorial :is(.workQueue,.taskSection) .task{background:var(--surface);outline:1px solid var(--line);outline-offset:-1px}
+.editorial :is(.workQueue,.taskSection) .task:is(:hover,:focus-visible){background:#f4edf8}
+.editorial :is(.workQueue,.taskSection) .task:not(:disabled):active{background:#eadcf2}
+.editorial :is(.workQueue,.taskSection) .task:focus-visible{outline:2px solid #8651b3;outline-offset:-2px}
+/* Secondary task pages use the same solid cards on a transparent list. */
+.editorial .taskSection{background:transparent;border:0;padding:0}
+.editorial .taskSection>.sectionHead,
+.editorial .taskSection>.empty{background:var(--surface);border:1px solid var(--line);border-radius:5px}
+.editorial .taskSection>.sectionHead{margin:0 0 8px;padding:10px 15px}
+.editorial .taskSection>.empty{color:var(--muted)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+  .editorial .mastTitle{cursor:grab}
+  .editorial .mastTitle .mastCopy{cursor:text}
+  .editorial[data-spot-drag=on],.editorial[data-spot-drag=on] *{cursor:grabbing}
+}
+/* Put tools with the work, not with the page title. */
+.editorial .homeLayout{grid-template-areas:"queue commands" "queue health";grid-template-rows:auto 1fr;column-gap:21px;row-gap:10px}
+.editorial .homeLayout>.workQueue{grid-area:queue}
+.deskCommands{grid-area:commands;padding:13px 14px 10px;background:var(--surface);border:1px solid var(--line)}
+.deskCommands h2,.editorial .homeStatus h2{font-size:16px}
+.deskCommands .mastActions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:9px 0 5px}
+.deskCommands .mastActions button{white-space:nowrap;min-width:0;padding-inline:8px}
+.deskCommands .deskLink{display:flex;width:100%;padding:7px 8px;border:0;font-size:13px}
+.editorial .homeStatus{grid-area:health;align-self:start}
+.editorial .homeStatus .railHealth{margin-top:9px}
+.subpageActions{display:flex;justify-content:flex-end;margin-bottom:12px}
+.subpageActions .mastActions{display:flex;gap:8px;padding:4px;background:var(--surface);border:1px solid var(--line)}
+@media(max-width:890px){
+ .editorial .homeLayout{grid-template-columns:minmax(0,1fr);grid-template-areas:"commands" "queue" "health";grid-template-rows:auto}
+ .deskCommands{display:flex;flex-wrap:wrap;gap:7px 10px;align-items:center;padding:9px 11px}
+ .deskCommands .mastActions{margin:0 0 0 auto}
+ .deskCommands .deskLink{width:auto;margin-left:auto;min-height:34px}
+}
+@media(max-width:480px){
+ .deskCommands .mastActions{width:100%}
+ .deskCommands .deskLink{width:100%;margin:0}
+}
+/* Corner family: 10px surfaces, 6px controls, 4px small labels. */
+.editorial{--r-surface:10px;--r-control:6px;--r-detail:4px}
+.editorial :is(.deskIndex,.deskCommands,.homeStatus,.panel,.recruitBoard,.healthCard,.source,.notice,.error),
+.editorial .taskSection>:is(.sectionHead,.empty){border-radius:var(--r-surface)}
+.editorial :is(.workQueue,.taskSection) .task,
+.editorial :is(.outline,.primary,.iconClose,.deskLink,.railHead button,.railHealthItem,.boardCheck,.stageBubble,.drawerHeader>button,.stageSwitch button,.boardPager button,.drawerActions button,.row button,input:not([type=checkbox]),select,textarea){border-radius:var(--r-control)}
+.editorial :is(.kind,.queueGroupHead,.personTop span,.stageEmpty.zero,.brandMark,.legendTone){border-radius:var(--r-detail)}
+.editorial .workQueue .queueHeader{border-radius:var(--r-surface) var(--r-surface) 0 0}
+.editorial .workQueue :is(.queueFilters,.queueEmpty){border-radius:0 0 var(--r-surface) var(--r-surface)}
+.editorial :is(.boardDrawer,.workspaceSheet){border-radius:var(--r-surface) 0 0 var(--r-surface)}
+.editorial .subpageActions .mastActions{border-radius:var(--r-surface)}
+@media(max-width:490px){.editorial :is(.boardDrawer,.workspaceSheet){border-radius:0}}
+
+/* Right-aligned header controls share a height, not a fixed width. */
+.editorial>.topbar{--header-control-height:32px;background:transparent;gap:8px}
+.editorial .topbar nav{margin-inline-start:auto;background:transparent;padding:3px;gap:2px}
+/* Paint each button, not the taller padded scroll container. */
+:where(.editorial) .topbar nav button{background:var(--canvas)}
+.editorial .topbar .brand{background:var(--canvas);border-radius:var(--r-control);padding:3px 5px 3px 3px;margin-inline-start:-3px}
+.editorial .topbar .asideFoot{margin-inline-start:0;background:var(--canvas)}
+.editorial .topbar :is(nav button,.asideFoot){inline-size:auto;flex:none;justify-content:center;min-height:var(--header-control-height);padding:4px 8px;border:0;border-radius:var(--r-control);font-size:13px;line-height:1.4}
+@media(max-width:650px){.editorial>.topbar{--header-control-height:36px}.editorial .topbar nav button{padding-inline:7px}}
+.editorial .mast-pipeline{min-height:114px;padding-block:10px 12px}
+.mast-pipeline .mastCopy h1,.mast-pipeline .mastReveal strong{font-size:clamp(36px,4.5vw,62px)}
+.editorial .deskHeader:has(.mast-pipeline){margin-bottom:12px}
+.editorial .boardIntro{align-items:center;gap:10px 18px}
+.boardIntroSide{display:grid;justify-items:end;gap:5px}
+.boardIntroSide .mastActions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+.boardIntroSide .mastActions button{white-space:nowrap}
+.boardIntroSide .boardUpdate{white-space:normal}
+.boardIntroSide .boardUpdate span{display:inline-block;margin:0 0 0 8px}
+.boardRecovery{display:flex;justify-content:space-between;align-items:center;gap:5px 12px;flex-wrap:wrap;margin-top:6px;padding-top:5px;border-top:1px solid #a9702936}
+.boardStatusLink{font:inherit;color:#583b24;background:none;font-weight:650;padding:3px 6px;border-radius:var(--r-control)}
+.boardStatusLink:is(:hover,:focus-visible){background:var(--hover-ink);color:#fff}
+@media(max-width:650px){
+ .editorial>.topbar nav{width:100%;margin-inline-start:0}
+ .editorial .mast-pipeline{min-height:92px}
+ .boardIntroSide{width:100%;justify-items:start}
+ .boardIntroSide .mastActions{justify-content:flex-start}
+}
